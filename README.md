@@ -1,17 +1,18 @@
 # Hydro Lodge
 
-Hydro Lodge is a portable, modular indoor food-growing system designed to bring food production into homes, cafés and community spaces. It combines soil-based and hydroponic growing in a furniture-grade unit, connecting individual food production with a broader vision for regional resource development.
+Hydro Lodge is a YSSL project exploring a portable, modular indoor growing system that combines soil-based and hydroponic cultivation for homes, cafés, and community spaces. This repository is the project overview; product design files and software implementation are maintained separately in the linked repositories.
 
 ## The Physical Unit
-- A compact, hexagonal design with three growing levels, approximately 2.5 by 3 feet.
-- Designed to be attractive, sturdy and practical, while allowing the unit to be disassembled and transported.
-- Supports leafy greens, vines and other food crops through a combination of growing methods.
+- The design concept is a compact, hexagonal unit with three growing levels, approximately 2.5 by 3 feet.
+- The size, portability, and crop range are design goals; this repository does not document a validated production yield.
+- The system is in development, with physical prototyping and testing described as ongoing.
 
-## Supporting Systems
-- **App:** Plant tracking, unit management, growth-stage monitoring and educational content.
-- **Server:** Backend services and data management supporting the companion app; environmental readings currently include simulated data.
-- **Sensor:** Experimental electrical impedance tomography (EIT) research exploring ways to detect changes beneath the growing medium.
-- **Web:** Online content and educational resources supporting the project.
+## Project components and current status
+- **App:** A React Native/Expo app prototype with account, unit, plant, article, event, and education screens. Some monitoring views use demonstration data; backend-dependent behavior needs separate configuration.
+- **Server:** A local Node.js/Express and SQLite development backend. It is not a production deployment, and it does not integrate the experimental sensor service.
+- **Sensor:** EIT acquisition and reconstruction experiments with dry- and wet-soil results. The reconstructions are not validated images of individual roots.
+- **Web:** The linked WordPress repository currently contains only a README; no site source is tracked there.
+- **Planning:** The general repository contains a draft, incomplete OpenAPI schema, not a running API or authoritative contract.
 
 ## Intended Uses
 - **Households:** Increase access to fresh produce, with a design target of 75 cups per month to help reduce household food costs.
@@ -20,7 +21,7 @@ Hydro Lodge is a portable, modular indoor food-growing system designed to bring 
 
 ## Development and Direction
 Physical prototyping, app development and sensor research form the project's current development work. The components are at different stages of prototyping, refinement and testing.
-A proposed 20-unit pilot in Uptown Saint John will explore household, business and community uses, while examining local food needs and production capacity.
+A 20-unit pilot in Uptown Saint John has been proposed, but this repository does not document it as launched.
 The longer-term direction connects neighbourhood growing with regional production, natural-resource development and future aquaponics research.
 
 ## Project Repositories
@@ -29,11 +30,11 @@ The longer-term direction connects neighbourhood growing with regional productio
 - **[Hydro Lodge Server](https://github.com/ysslincofficial/Hydrolodge-Server):** Backend services and data management.
 - **[Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge-WordPress):** Website development.
 - **[Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge-WordPress-Database):** Database structure and related files.
-- **[Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo):** General project references and API planning.
+- **[Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo):** Project references and a draft API schema.
 
 ## What support enables
 
-Support helps us prototype and test the Hydro Lodge growing system, develop its companion app, and advance experimental sensor research. It can also help us explore household and community growing pilots and share practical growing education.
+Support helps us prototype the growing system, develop its companion app, and continue experimental sensor research. It can also help explore household and community growing pilots and practical growing education.
 
 We share what is working, what remains experimental, and what we are working toward.
 
