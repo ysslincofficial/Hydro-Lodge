@@ -32,4 +32,4 @@ Original Hydro Lodge materials owned by or authorized for licensing by YSSL Inc.
 ## Support
 Support helps advance physical prototyping, software development, sensor integration and future growing initiatives.
 
-[Support YSSL Inc. on GitHub Sponsors](https\://github.com/sponsors/ysslincofficial) or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).\
+[Support YSSL Inc. on GitHub Sponsors](https\://github.com/sponsors/ysslincofficial) or contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
