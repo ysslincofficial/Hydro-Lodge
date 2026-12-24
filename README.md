@@ -30,3 +30,7 @@ The longer-term direction connects neighbourhood growing with regional productio
 - **[Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge-WordPress):** Website development.
 - **[Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge-WordPress-Database):** Database structure and related files.
 - **[Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo):** General project references and API planning.
+
+## Support this work
+
+Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
