@@ -26,7 +26,7 @@ The longer-term direction connects neighbourhood growing with regional productio
 ## Project Repositories
 - **[Hydro Lodge App](https://github.com/ysslincofficial/Hydro-Lodge-App):** Companion application.
 - **[Hydro Lodge Sensor](https://github.com/ysslincofficial/Hydro-Lodge-Sensor):** Sensor research and experimental data.
-- **[Hydro Lodge Server](https://github.com/ysslincofficial/Hydrolodge_Server):** Backend services and data management.
-- **[Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge_WordPress):** Website development.
-- **[Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge_WordPress_Database):** Database structure and related files.
+- **[Hydro Lodge Server](https://github.com/ysslincofficial/Hydrolodge-Server):** Backend services and data management.
+- **[Hydro Lodge WordPress](https://github.com/ysslincofficial/HydroLodge-WordPress):** Website development.
+- **[Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge-WordPress-Database):** Database structure and related files.
 - **[Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo):** General project references and API planning.
