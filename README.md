@@ -31,6 +31,10 @@ The longer-term direction connects neighbourhood growing with regional productio
 - **[Hydro Lodge WordPress Database](https://github.com/ysslincofficial/Hydrolodge-WordPress-Database):** Database structure and related files.
 - **[Hydro Lodge General](https://github.com/ysslincofficial/Hydrolodge-General-Repo):** General project references and API planning.
 
-## Support this work
+## What support enables
 
-Support the development of YSSL projects through [GitHub Sponsors](https://github.com/sponsors/ysslincofficial).
+Support helps us prototype and test the Hydro Lodge growing system, develop its companion app, and advance experimental sensor research. It can also help us explore household and community growing pilots and share practical growing education.
+
+We share what is working, what remains experimental, and what we are working toward.
+
+**[Sponsor YSSL on GitHub Sponsors](https://github.com/sponsors/ysslincofficial)** to support our company-level work. For partnership inquiries or other support arrangements, contact [hi@yoursweetspot.life](mailto:hi@yoursweetspot.life).
